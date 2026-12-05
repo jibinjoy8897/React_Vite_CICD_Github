@@ -1,9 +1,9 @@
-import { useState } from "react";
-import heroImg from "./assets/hero.png";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "./assets/vite.svg";
-import "./App.css";
-import { ReactFlowComponent } from "./components/reactFlow/ReactFlow";
+import { useState } from 'react';
+import heroImg from './assets/hero.png';
+import reactLogo from './assets/react.svg';
+import viteLogo from './assets/vite.svg';
+import './App.css';
+import { ReactFlowComponent } from './components/reactFlow/ReactFlow';
 
 function App() {
   const [count, setCount] = useState(0);
@@ -16,8 +16,8 @@ function App() {
           <img src={reactLogo} className="framework" alt="React logo" />
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
-        <div>
-           <ReactFlowComponent />
+        <div style={{ width: '100vw', height: '100vh' }}>
+          <ReactFlowComponent />
           <h1>Get started</h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
@@ -28,11 +28,9 @@ function App() {
           className="counter"
           onClick={() => setCount((count) => count + 1)}
         >
-          Count is {1}
+          Count is {count}
         </button>
-       
       </section>
-      
       <div className="ticks"></div>
     </>
   );
